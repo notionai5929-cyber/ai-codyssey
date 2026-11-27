@@ -249,6 +249,8 @@ Github와 Codyssey를 연동하기 위해 만들어진 Repository입니다.
   ubuntu:latest        6a06111c3b0a        163MB         45.9MB    U
   ```
 
+  ![alt text](image-1.png)
+
 - 컨테이너 실행, 중지, 목록 확인
 
   ```bash
