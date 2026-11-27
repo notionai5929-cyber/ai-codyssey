@@ -581,3 +581,9 @@ $ sudo docker info
 ```
 
   <img width="696" height="402" alt="image" src="https://github.com/user-attachments/assets/c5a7d277-b2f1-4c88-8409-28c85a72ddc2" />
+
+폴더 구조
+~/codyssey/ # 프로젝트 루트: 전체 미션 문서(README.md) 및 프로젝트 단위 설정 관리
+├── app/ # 앱/실습 작업 디렉토리: Dockerfile 및 실행 대상 코드·스크립트 관리
+│ └── site/ # 정적 콘텐츠 디렉토리: 웹 서버에 복사/제공할 HTML 등 소스 파일 보관
+└── state.json # 상태/데이터 파일(해당 미션 기준): 저장된 퀴즈·점수 등 영속 데이터 관리
