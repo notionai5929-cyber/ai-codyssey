@@ -511,6 +511,7 @@ exec 명령어는 이미 실행 중인 컨테이너 내부에 완전히 독립�
   init.defaultbranch=main
   ```
 - VScode 연동 증거 첨부
+
   ![alt text](image.png)
 
 - GitHub 저장소 연동 증거 첨부
